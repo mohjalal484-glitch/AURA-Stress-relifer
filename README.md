@@ -1,6 +1,6 @@
-# Aura Companion
+# AURA Stress relifer
 
-A private workspace for the Aura wellness web app.
+The Aura wellness web app and its setup documentation.
 
 ## Website and documentation
 
@@ -10,7 +10,7 @@ A private workspace for the Aura wellness web app.
 
 The website includes English and Malayalam guided conversations, mood check-ins, adaptive themes, a calm toolkit, journaling, and wearable CSV imports.
 
-## Open privately with GitHub Codespaces
+## Run with GitHub Codespaces
 
 1. On the repository page, select **Code**, then **Codespaces** and **Create codespace on main**.
 2. Wait for the workspace to start Aura. In the **Ports** panel, open port **8787** while signed in to GitHub.
