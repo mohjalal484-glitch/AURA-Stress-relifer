@@ -4,11 +4,18 @@ The Aura wellness web app and its setup documentation.
 
 ## Website and documentation
 
+- [Standalone HTML website](./index.html)
 - [Website files](./aura-companion/)
 - [Website guide](./aura-companion/README.md)
 - [Optional AI service guide](./aura-service/README.md)
 
 The website includes English and Malayalam guided conversations, mood check-ins, adaptive themes, a calm toolkit, journaling, and wearable CSV imports.
+
+## Open the standalone HTML file
+
+Download `index.html` and open it in a browser. The file includes the styles and scripts. GitHub's file view displays the code. Download the file to run it, or serve it with a web host.
+
+Some browser features, including microphone input, depend on browser permissions and a secure web address. The standalone file does not register a service worker or provide the optional AI service. To regenerate it after editing the source, run `python3 build-html.py` from the repository root.
 
 ## Run with GitHub Codespaces
 

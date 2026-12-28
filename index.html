@@ -1,0 +1,468 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#f6f5f2">
+<title>Aura — Your calm companion</title>
+
+<link rel="icon" href="data:image/png;base64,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">
+
+<style>
+*{box-sizing:border-box} :root{font-family:Inter,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;color:#252636;background:#f6f5f2;--ink:#252636;--muted:#747482;--purple:#6754b3;--line:#e2e0dc;--paper:#fffefa}body{margin:0;min-height:100vh;display:flex}button,input,textarea{font:inherit}button{cursor:pointer}button:focus-visible,textarea:focus-visible,input:focus-visible{outline:3px solid #8877dc;outline-offset:3px}button{border:0}svg{width:20px;height:20px;display:block;flex-shrink:0}.sidebar{width:244px;flex:none;border-right:1px solid var(--line);padding:34px 20px 20px;display:flex;flex-direction:column;min-height:100vh;background:#fbfaf7}.brand{display:flex;align-items:center;gap:12px;padding:0 7px 53px}.brandmark{width:43px;height:43px;display:grid;place-items:center;background:#292541;border-radius:15px;color:#d8ceff}.brandmark svg{width:31px;height:31px}.brand strong{font-size:30px;letter-spacing:-1.8px;line-height:1;font-weight:680}.brand small,.nav-label,.eyebrow,.tag,.section-kicker{display:block;font-size:10px;letter-spacing:1.65px;font-weight:700}.brand small{color:#797681;letter-spacing:1.4px;margin-top:5px;font-size:8px}.nav-label{color:#83808b;padding:0 12px;margin-bottom:14px}nav{display:grid;gap:6px}.navbtn,.settings{display:flex;align-items:center;gap:12px;text-align:left;padding:13px 12px;border-radius:11px;background:transparent;color:#62616e;font-weight:550;font-size:14px}.navbtn.active{background:#eae5f7;color:#514091;font-weight:680}.navbtn:hover,.settings:hover{background:#eeebf4}.navbtn svg,.settings svg{width:19px;height:19px}.side-bottom{margin-top:auto;padding-top:40px}.privacy{display:flex;gap:10px;align-items:center;padding:14px 10px;border-top:1px solid var(--line);border-bottom:1px solid var(--line);margin-bottom:8px;color:#62578c}.privacy b,.privacy small{display:block}.privacy b{font-size:13px;color:var(--ink)}.privacy small{font-size:11px;color:var(--muted);margin-top:3px}.settings{width:100%}main{width:calc(100% - 244px);max-width:1600px;padding:34px clamp(24px,4.1vw,72px) 22px;margin:auto;align-self:flex-start}.top{display:flex;align-items:center;justify-content:space-between;margin-bottom:25px}.eyebrow{color:#777281;font-size:10px;letter-spacing:1.8px;margin-bottom:5px}h1,h2,h3,p{margin:0}h1{font-size:30px;letter-spacing:-1.3px;font-weight:650;line-height:1.2}.date{display:flex;align-items:center;gap:8px;color:#6e6b79;font-size:13px;background:#fbfaf7;border:1px solid var(--line);border-radius:30px;padding:9px 13px}.date svg{width:16px;height:16px}.hero{position:relative;isolation:isolate;overflow:hidden;border-radius:24px;min-height:322px;background:radial-gradient(ellipse at 76% 55%,#343267 0%,#252347 30%,#181a31 65%,#16192d 100%);color:#fff;display:flex;align-items:center;border:1px solid #30304b;box-shadow:0 12px 30px #25213c16}.hero:before{content:"";position:absolute;inset:0;z-index:-1;background-image:linear-gradient(#a4a0ff0a 1px,transparent 1px),linear-gradient(90deg,#a4a0ff0a 1px,transparent 1px);background-size:34px 34px;mask-image:linear-gradient(to right,transparent 20%,black)}.hero-copy{position:relative;z-index:2;padding:31px clamp(24px,3vw,48px);width:62%;pointer-events:none}.hero-copy button{pointer-events:auto}.status{display:inline-flex;align-items:center;gap:8px;color:#d6d0ff;border:1px solid #716aaa75;background:#8173d51f;border-radius:30px;padding:6px 10px;font-size:10px;font-weight:700;letter-spacing:1.4px}.dot{width:7px;height:7px;border-radius:50%;background:#a99bff;box-shadow:0 0 10px #a99bff}.hero h2{font-size:clamp(32px,3.8vw,62px);line-height:1.04;letter-spacing:-2.8px;font-weight:620;margin:19px 0 11px}.hero p{color:#c1bfd6;font-size:clamp(14px,1.2vw,17px);line-height:1.55;max-width:390px}.actions{display:flex;align-items:center;gap:17px;margin-top:23px;flex-wrap:wrap}.primary,.secondary,.textbtn{display:inline-flex;align-items:center;justify-content:center;gap:8px;font-weight:650;font-size:14px;border-radius:12px;padding:12px 17px}.primary{background:#6754b3;color:white}.hero .primary{background:#e0d8ff;color:#292144;box-shadow:0 3px 16px #a68aff32}.primary:hover{filter:brightness(1.08)}.textbtn{background:transparent;color:inherit;padding:9px 0}.hero .textbtn{color:#d9d2ff}.orb-wrap{position:absolute;right:0;top:0;width:43%;height:100%;display:grid;place-items:center;pointer-events:none}.orb-wrap canvas{width:100%;height:100%;display:block}.section{margin-top:27px}.section-head{display:flex;align-items:center;justify-content:space-between;gap:10px;margin-bottom:13px}.section-head h2,.panel h2{font-size:22px;letter-spacing:-.85px;font-weight:650}.section-head span{color:var(--muted);font-size:13px}.panel,.tool-card,.mood-panel,.entry{background:var(--paper);border:1px solid var(--line);border-radius:18px}.mood-panel{padding:19px 21px;display:flex;align-items:center;justify-content:space-between;gap:16px}.mood-intro{display:flex;align-items:center;gap:12px}.mood-icon,.tool-icon{display:grid;place-items:center;flex:none;border-radius:13px}.mood-icon{width:42px;height:42px;background:#eee8fb;color:#6853b0}.mood-intro h3{font-size:17px;letter-spacing:-.4px}.mood-intro p,.tool-card p,.subtle{color:var(--muted);font-size:13px;line-height:1.5}.moods{display:flex;gap:6px;flex-wrap:wrap}.mood{padding:8px 10px;border:1px solid var(--line);border-radius:10px;background:#f9f8f5;color:#565462;font-size:12px;font-weight:600;display:flex;align-items:center;gap:6px}.mood span{font-size:17px}.mood.selected{background:#ebe4fa;border-color:#a99ada;color:#4e3d8f}.tool-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:13px}.tool-card{padding:19px;text-align:left;position:relative;min-height:150px;display:flex;flex-direction:column;align-items:flex-start;transition:transform .15s,border-color .15s}.tool-card:hover{transform:translateY(-3px);border-color:#a89acb}.tool-icon{width:39px;height:39px;margin-bottom:13px}.lav{background:#ece6fa;color:#6550a8}.mint{background:#dff0e8;color:#38775c}.peach{background:#fae7d8;color:#a46137}.tool-card h3{font-size:17px;letter-spacing:-.5px;margin-bottom:4px}.tool-card .arrow{position:absolute;right:17px;top:20px;color:#8a8594}.tool-card .arrow svg{width:16px;height:16px}.recent{display:flex;align-items:center;gap:10px;color:var(--muted);font-size:13px}.panel{padding:22px}.entries{display:grid;gap:10px}.entry{padding:17px 19px}.entry small{color:var(--muted)}.entry p{margin-top:8px;line-height:1.5;white-space:pre-wrap;overflow-wrap:anywhere}.entry b{color:#5c489f}.page-intro{margin-bottom:20px;color:var(--muted);line-height:1.6}.panel textarea,dialog textarea,dialog input{width:100%;border:1px solid var(--line);border-radius:12px;background:#faf9f6;color:var(--ink);padding:12px;resize:vertical}.panel textarea,dialog textarea{min-height:100px}.compose{display:grid;gap:12px}.reply{border-left:3px solid #aa98e2;padding:12px 15px;background:#f1ecfc;border-radius:5px 12px 12px 5px;line-height:1.55}.secondary{background:#eee9fa;color:#514091}.empty{padding:30px;text-align:center;color:var(--muted)}footer{margin-top:25px;font-size:11px;color:#888491;text-align:center}footer span{color:#8270bd;margin:0 4px}dialog{border:1px solid var(--line);border-radius:22px;background:var(--paper);color:var(--ink);width:min(470px,calc(100% - 28px));padding:24px;box-shadow:0 20px 80px #1c173b40}dialog::backdrop{background:#211b3a70;backdrop-filter:blur(3px)}.modal-top{display:flex;justify-content:space-between;align-items:center;margin-bottom:12px}.modal-top h2{font-size:23px;letter-spacing:-.8px}.close{background:#efedf1;color:#54515e;border-radius:50%;width:32px;height:32px;display:grid;place-items:center}.close svg{width:16px;height:16px}.breath-stage{display:grid;place-items:center;height:190px}.breath-ball{width:105px;height:105px;border-radius:50%;background:radial-gradient(circle at 30% 25%,#e4d9ff,#9076dd 60%,#5c499a);box-shadow:0 0 38px #a18ae76b;transition:transform 4s ease-in-out}.breath-ball.inhale{transform:scale(1.5)}.breath-ball.hold{transform:scale(1.5)}.breath-ball.exhale{transform:scale(.85);transition-duration:6s}.center{text-align:center}.modal-actions{display:flex;gap:10px;justify-content:flex-end;margin-top:16px}.ground-list{display:grid;gap:9px;margin-top:14px}.ground-list label{display:flex;gap:10px;align-items:center;font-size:14px}.ground-list input{width:auto}.muted{color:var(--muted);font-size:13px;line-height:1.55}#toast{position:fixed;bottom:18px;right:18px;background:#292541;color:white;padding:12px 17px;border-radius:12px;font-size:13px;display:none;z-index:10}.stats{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin-bottom:18px}.stat{padding:20px}.stat strong{display:block;font-size:32px;color:#5d49a0}.mobile-label{display:none}
+@media(min-width:1500px){.hero{min-height:370px}}@media(max-width:1050px){.sidebar{width:195px;padding:27px 14px 16px}main{width:calc(100% - 195px);padding:27px 25px}.mood-panel{align-items:flex-start;flex-direction:column}.hero-copy{width:65%}.hero{min-height:300px}.orb-wrap{width:40%}}@media(max-width:700px){body{display:block}.sidebar{width:100%;min-height:0;padding:12px 16px 8px;border-right:0;border-bottom:1px solid var(--line)}.brand{padding:0 0 11px;gap:8px}.brandmark{width:34px;height:34px;border-radius:11px}.brandmark svg{width:24px;height:24px}.brand strong{font-size:23px}.brand small{font-size:7px}.nav-label,.side-bottom{display:none}nav{display:flex;gap:4px;overflow:auto}.navbtn{white-space:nowrap;font-size:12px;padding:9px 10px;gap:5px}.navbtn svg{width:15px;height:15px}main{width:100%;padding:20px 15px}.top{margin-bottom:16px}h1{font-size:25px}.date{font-size:11px;padding:7px 9px}.hero{min-height:310px}.hero-copy{width:72%;padding:22px 17px}.hero h2{font-size:34px;letter-spacing:-1.7px}.hero p{font-size:13px}.orb-wrap{width:38%;right:-5%}.actions{gap:10px;margin-top:16px}.primary,.textbtn,.secondary{font-size:13px}.tool-grid{grid-template-columns:1fr}.tool-card{min-height:0;padding:15px 16px 15px 66px}.tool-icon{position:absolute;left:15px;top:16px;margin:0}.tool-card .arrow{top:17px}.tool-card h3{padding-right:12px}.section{margin-top:20px}.section-head h2{font-size:20px}.mood-panel{padding:15px}.moods{gap:5px}.mood{padding:7px 8px}.stats{grid-template-columns:1fr}.mobile-label{display:block}}
+@media(max-width:700px){nav .mobile-label{display:flex}}
+
+</style>
+</head>
+<body>
+<aside class="sidebar">
+  <div class="brand"><span class="brandmark" id="brandmark"></span><div><strong>Aura</strong><small>CALM COMPANION</small></div></div>
+  <div class="nav-label">WORKSPACE</div>
+  <nav id="nav" aria-label="Main navigation"></nav>
+  <div class="side-bottom"><div class="privacy"><span id="shield"></span><div><b>Private space</b><small>Saved on this device</small></div></div><button class="settings" id="settings"></button></div>
+</aside>
+<main>
+  <header class="top"><div><div class="eyebrow">PERSONAL SPACE</div><h1 id="page-title">Dashboard</h1></div><div class="date" id="date"></div></header>
+  <div id="content"></div>
+  <footer>Made for a little more calm <span>✦</span> Aura</footer>
+</main>
+<dialog id="modal"><div id="modal-content"></div></dialog>
+<div id="toast" role="status"></div>
+<script>
+(function(){
+ const android=!!window.AuraNative;
+ const key='aura-companion-prefs-v1';
+ let saved={};
+ try{saved=JSON.parse(android?window.AuraNative.getPrefs():localStorage.getItem(key)||'{}')}catch{}
+ if(!saved.language)saved.language=navigator.language?.startsWith('ml')?'ml-IN':'en-US';
+ window.auraInitialPrefs=saved;
+ window.AuraPlatform={
+  isWeb:!android,healthName:android?'Health Connect':null,
+  defaultEndpoint:'',
+  post(name,value){
+   if(android){window.AuraNative.post(name,JSON.stringify(value));return}
+   if(name==='auraPrefs'){try{localStorage.setItem(key,value)}catch{};return}
+   if(name==='auraSpeak'){
+    if(!('speechSynthesis' in window))return;
+    speechSynthesis.cancel();
+    if(value.text){const utterance=new SpeechSynthesisUtterance(value.text);utterance.lang=value.language;speechSynthesis.speak(utterance)}
+    return
+   }
+   if(name==='auraAI'){
+    fetch(value.endpoint,{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify(value.body)})
+     .then(r=>{if(!r.ok)throw Error();return r.json()})
+     .then(r=>window.auraAIResult({id:value.id,...r}))
+     .catch(()=>window.auraAIResult({id:value.id,error:'Online reply unavailable.'}));
+   }
+  }
+ };
+})();
+
+</script>
+<script>
+const icons = {
+ orbit:'<circle cx="12" cy="12" r="8.5"/><ellipse cx="12" cy="12" rx="4" ry="8.5" transform="rotate(35 12 12)"/><path d="M4 15c4 2 11-1 16-6"/>',
+ grid:'<rect x="3" y="3" width="7" height="7" rx="2"/><rect x="14" y="3" width="7" height="7" rx="2"/><rect x="3" y="14" width="7" height="7" rx="2"/><rect x="14" y="14" width="7" height="7" rx="2"/>',
+ chat:'<path d="M20 11a8 8 0 0 1-8 8H7l-4 2v-5a8 8 0 1 1 17-5Z"/><path d="M8 10h8M8 14h5"/>',
+ wind:'<path d="M3 8h12a3 3 0 1 0-3-3M2 12h17a3 3 0 1 1-3 3M4 16h7a3 3 0 1 1-3 3"/>',
+ chart:'<path d="M4 20V5M4 20h17M8 16v-4M13 16V8M18 16V4"/>',
+ shield:'<path d="M12 2 4 5v6c0 5 3.5 8.5 8 11 4.5-2.5 8-6 8-11V5z"/><path d="m8 12 3 3 5-6"/>',
+ settings:'<path d="m10 3 4 0 1 3 3 1 2-1 2 4-2 2v2l2 2-2 4-3-1-2 1-1 2h-4l-1-3-3-1-2 1-2-4 2-2v-2L2 8l2-3 3 1 2-1z"/><circle cx="12" cy="12" r="3"/>',
+ mic:'<rect x="9" y="2" width="6" height="13" rx="3"/><path d="M5 11a7 7 0 0 0 14 0M12 18v4M8 22h8"/>',
+ calendar:'<rect x="3" y="5" width="18" height="16" rx="3"/><path d="M7 2v6M17 2v6M3 10h18"/>',
+ heart:'<path d="M20.5 8c0 5-8.5 11-8.5 11S3.5 13 3.5 8a4.5 4.5 0 0 1 8.5-2 4.5 4.5 0 0 1 8.5 2Z"/>',
+ target:'<circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="5"/><circle cx="12" cy="12" r="1"/>',
+ book:'<path d="M12 6c-3-3-6-3-9-2v14c4-1 7 0 9 3 2-3 5-4 9-3V4c-3-1-6-1-9 2ZM12 6v15"/>',
+ arrow:'<path d="M6 18 18 6M8 6h10v10"/>',
+ close:'<path d="m6 6 12 12M18 6 6 18"/>',
+ pen:'<path d="m4 20 4-1L20 7l-4-4L4 15zM13 6l4 4"/>'
+};
+function icon(name){return '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">'+icons[name]+'</svg>'}
+const $=s=>document.querySelector(s);
+$('#brandmark').innerHTML=icon('orbit'); $('#shield').innerHTML=icon('shield');
+$('#date').innerHTML=icon('calendar')+'<span>'+new Date().toLocaleDateString(undefined,{weekday:'short',month:'short',day:'numeric'})+'</span>';
+const pages=[['Dashboard','grid'],['Conversations','chat'],['Calm tools','wind'],['Insights','chart']];
+let page='Dashboard', records=[], memoryOnly=false;
+try{records=JSON.parse(localStorage.getItem('aura-records-v1')||'[]'); if(!Array.isArray(records)) records=[]}catch{memoryOnly=true}
+function save(){try{localStorage.setItem('aura-records-v1',JSON.stringify(records))}catch{memoryOnly=true;toast('Device storage is unavailable. Changes will last for this session only.')}}
+function esc(s){return String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]))}
+function toast(s){const t=$('#toast');t.textContent=s;t.style.display='block';clearTimeout(toast.timer);toast.timer=setTimeout(()=>t.style.display='none',3500)}
+function navigate(p){page=p;render()}
+function nav(){ $('#nav').innerHTML=[...pages,['Settings','settings']].map(([p,i],n)=>'<button class="navbtn '+(p===page?'active':'')+(n===4?' mobile-label':'')+'" data-page="'+p+'" '+(p===page?'aria-current="page"':'')+'>'+icon(i)+p+'</button>').join(''); $('#nav').querySelectorAll('button').forEach(b=>b.onclick=()=>navigate(b.dataset.page)); }
+$('#settings').innerHTML=icon('settings')+' Settings';$('#settings').onclick=()=>navigate('Settings');
+const moods=[['😌','Calm'],['🙂','Okay'],['😟','Anxious'],['😣','Stressed']];
+const tools=[['Breathing space','Follow a gentle breathing rhythm.','wind','lav','breath'],['5–4–3–2–1 grounding','Reconnect with your surroundings.','target','mint','ground'],['Reflective journal','Put your thoughts into words.','book','peach','journal']];
+function toolCards(){return '<div class="tool-grid">'+tools.map(([title,desc,i,color,act])=>'<button class="tool-card" data-tool="'+act+'"><span class="tool-icon '+color+'">'+icon(i)+'</span><span class="arrow">'+icon('arrow')+'</span><h3>'+title+'</h3><p>'+desc+'</p></button>').join('')+'</div>'}
+function bindTools(){document.querySelectorAll('[data-tool]').forEach(b=>b.onclick=()=>openTool(b.dataset.tool))}
+function render(){
+ nav();$('#page-title').textContent=page;const c=$('#content');
+ if(page==='Dashboard'){
+ c.innerHTML='<section class="hero"><div class="hero-copy"><span class="status"><i class="dot"></i> COMPANION READY</span><h2>Your space to<br>decompress.</h2><p>Talk through what’s on your mind. Aura can help you pause, reflect, and find a calmer next step.</p><div class="actions"><button class="primary" id="talk">'+icon('mic')+' Start talking</button><button class="textbtn" id="type">'+icon('pen')+' Type instead</button></div></div><div class="orb-wrap"><canvas id="orb" aria-hidden="true"></canvas></div></section>'+
+ '<section class="section"><div class="section-head"><h2>Daily check-in</h2><span>How are you feeling?</span></div><div class="mood-panel"><div class="mood-intro"><span class="mood-icon">'+icon('heart')+'</span><div><h3>Check in with yourself</h3><p>A moment to notice your mood.</p></div></div><div class="moods">'+moods.map(([e,m])=>'<button class="mood" data-mood="'+m+'"><span>'+e+'</span>'+m+'</button>').join('')+'</div></div></section>'+
+ '<section class="section"><div class="section-head"><h2>Calm toolkit</h2><span>Choose a practice</span></div>'+toolCards()+'</section>';
+ $('#talk').onclick=voiceIntro;$('#type').onclick=()=>{navigate('Conversations');$('#message').focus()};
+ document.querySelectorAll('[data-mood]').forEach(b=>b.onclick=()=>{records.unshift({type:'mood',value:b.dataset.mood,time:Date.now()});save();document.querySelectorAll('[data-mood]').forEach(x=>x.classList.toggle('selected',x===b));toast('Mood check-in saved')});
+ drawOrb();
+ }else if(page==='Conversations'){
+ c.innerHTML='<p class="page-intro">Share what’s on your mind at your own pace. Aura offers simple, guided reflections.</p><section class="panel compose"><h2>Talk to Aura</h2><textarea id="message" placeholder="What’s been weighing on you?" aria-label="Your message"></textarea><div class="actions" style="margin-top:0"><button class="primary" id="send">Share with Aura</button><button class="secondary" id="voice">'+icon('mic')+' Use microphone</button></div><div id="reply" aria-live="polite"></div><p class="muted">Messages are saved in this browser on this device. Aura uses guided responses and cannot diagnose or provide professional care.</p></section><section class="section"><div class="section-head"><h2>Past conversations</h2></div><div class="entries">'+entries('chat')+'</div></section>';
+ $('#send').onclick=()=>share($('#message').value);$('#voice').onclick=voiceIntro;
+ }else if(page==='Calm tools'){
+ c.innerHTML='<p class="page-intro">Pick a practice that feels comfortable. You can stop at any time.</p>'+toolCards();
+ }else if(page==='Insights'){
+ const m=records.filter(r=>r.type==='mood'), chats=records.filter(r=>r.type==='chat'), j=records.filter(r=>r.type==='journal');
+ c.innerHTML='<p class="page-intro">A look at your own check-ins and reflections on this device.</p><div class="stats">'+[['Mood check-ins',m.length],['Conversations',chats.length],['Journal entries',j.length]].map(([l,n])=>'<div class="panel stat"><strong>'+n+'</strong><span class="muted">'+l+'</span></div>').join('')+'</div><section class="panel"><h2>Recent moods</h2>'+(m.length?m.slice(0,14).map(r=>'<p style="margin-top:10px">'+esc(r.value)+' <small class="muted"> · '+dateStr(r.time)+'</small></p>').join(''):'<p class="muted">Complete a daily check-in to see your moods here.</p>')+'</section><section class="section"><div class="section-head"><h2>Journal history</h2></div><div class="entries">'+entries('journal')+'</div></section>';
+ }else{
+ c.innerHTML='<section class="panel compose"><h2>Privacy and settings</h2><p class="muted">Your check-ins, conversations, and journal entries are stored in this browser on this device. Clearing browser data may remove them. Microphone recognition may use your browser’s online speech service.</p><button class="secondary" id="install">Install Aura</button><button class="secondary" id="clear">Clear saved data</button><p class="muted">Aura offers local guided reflections and optional online replies. It does not monitor you or contact emergency services.</p></section>';
+ if(window.AuraNative){$('#install').hidden=true}else{$('#install').onclick=installAura}
+ $('#clear').onclick=()=>{showModal('Clear saved data','<p class="muted">This permanently removes Aura’s saved check-ins, conversations, and journal entries from this browser.</p><div class="modal-actions"><button class="secondary" id="cancel-clear">Cancel</button><button class="primary" id="confirm-clear">Clear data</button></div>');$('#cancel-clear').onclick=closeModal;$('#confirm-clear').onclick=()=>{records=[];save();closeModal();render();toast('Saved data cleared')}}
+ }
+ bindTools();
+}
+function dateStr(t){return new Date(t).toLocaleString(undefined,{month:'short',day:'numeric',hour:'numeric',minute:'2-digit'})}
+function entries(type){const a=records.filter(r=>r.type===type);return a.length?a.map(r=>'<article class="entry"><small>'+dateStr(r.time)+'</small><p><b>You</b> · '+esc(r.value)+'</p>'+(r.reply?'<p><b>Aura</b> · '+esc(r.reply)+'</p>':'')+'</article>').join(''):'<div class="panel empty">Nothing saved here yet.</div>'}
+function respond(s){
+ const t=s.toLowerCase();
+ if(/suicid|kill myself|end my life|hurt myself|self.harm|want to die/.test(t))return 'I’m sorry you’re hurting. If you might act on these thoughts or are in immediate danger, call your local emergency number now. If you can, reach out to someone you trust or a local crisis line and stay with another person. Are you safe right now?';
+ if(/panic|anxious|anxiety|worried|worry|fear/.test(t))return 'That sounds unsettling. If it feels comfortable, place your feet on the floor and take one slow breath. What is the main thing you’re worried about right now?';
+ if(/stress|overwhelm|pressure|too much|deadline|work/.test(t))return 'It sounds like you’re carrying a lot. Let’s take one piece at a time. What is one small thing you could do next, and what could wait?';
+ if(/sad|lonely|depress|cry|grief|loss/.test(t))return 'I’m sorry things feel heavy right now. You deserve support. Would it help to name what feels hardest, or think of someone you could reach out to?';
+ if(/angry|anger|frustrat|mad/.test(t))return 'That sounds frustrating. Give yourself a moment before deciding what to do. What happened, and what do you need most right now?';
+ return 'Thank you for sharing that. Take a moment to notice how you’re feeling. What part of this would you like to explore, or what might make the next few minutes easier?';
+}
+function share(raw){const s=raw.trim();if(!s){toast('Write a message first');return}const reply=respond(s);records.unshift({type:'chat',value:s,reply,time:Date.now()});save();render();$('#reply').innerHTML='<div class="reply"><b>Aura</b><p>'+esc(reply)+'</p></div>';$('#reply').scrollIntoView({behavior:'smooth',block:'nearest'})}
+let cleanup=()=>{};
+function showModal(title,html){cleanup();cleanup=()=>{};const d=$('#modal');$('#modal-content').innerHTML='<div class="modal-top"><h2>'+title+'</h2><button class="close" aria-label="Close">'+icon('close')+'</button></div>'+html;$('.close').onclick=closeModal;if(!d.open)d.showModal()}
+function closeModal(){$('#modal').close()}
+$('#modal').addEventListener('close',()=>{cleanup();cleanup=()=>{}});
+function voiceIntro(){
+ if(window.AuraNative){nativeVoiceIntro();return}
+ const Speech=window.SpeechRecognition||window.webkitSpeechRecognition;
+ if(!Speech){showModal('Microphone unavailable','<p class="muted">This browser does not support speech recognition. You can still type your message in Conversations.</p><div class="modal-actions"><button class="primary" id="voice-type">Type instead</button></div>');$('#voice-type').onclick=()=>{closeModal();navigate('Conversations');$('#message').focus()};return}
+ showModal('Voice input','<p class="muted">Your browser may send audio to its speech recognition service. Start only if you’re comfortable with that. Review the transcript before sharing.</p><div class="modal-actions"><button class="primary" id="start-voice">'+icon('mic')+' Start microphone</button></div>');
+ $('#start-voice').onclick=()=>{
+ const rec=new Speech();rec.lang=(typeof prefs!=='undefined'&&prefs.language)||navigator.language||'en-US';rec.interimResults=true;rec.continuous=false;
+ showModal('Listening','<p class="muted" id="voice-status">Speak when you’re ready…</p><textarea id="transcript" aria-label="Transcript" placeholder="Your transcript appears here"></textarea><div class="modal-actions"><button class="secondary" id="stop-voice">Stop</button><button class="primary" id="use-voice">Use transcript</button></div>');
+ rec.onresult=e=>{$('#transcript').value=Array.from(e.results).map(r=>r[0].transcript).join(' ')};
+ rec.onerror=e=>{if($('#voice-status'))$('#voice-status').textContent='Microphone unavailable or stopped (' + e.error + '). You can type instead.'};
+ rec.onend=()=>{if($('#voice-status')&&$('#voice-status').textContent.startsWith('Speak'))$('#voice-status').textContent='Listening stopped. Review your transcript.'};
+ cleanup=()=>{try{rec.abort()}catch{}};
+ $('#stop-voice').onclick=()=>{try{rec.stop()}catch{}};
+ $('#use-voice').onclick=()=>{const s=$('#transcript').value;closeModal();navigate('Conversations');$('#message').value=s;$('#message').focus()};
+ try{rec.start()}catch{$('#voice-status').textContent='Could not start the microphone. You can type instead.'}
+ };
+}
+function nativeVoiceIntro(){
+ showModal('Voice input','<p class="muted">Your device’s speech service may process audio online. Review the transcript before sharing.</p><div class="modal-actions"><button class="primary" id="native-start">Start microphone</button></div>');
+ $('#native-start').onclick=()=>{showModal('Listening','<p class="muted" id="voice-status">Listening when permission is granted…</p><textarea id="transcript" aria-label="Transcript" placeholder="Transcript"></textarea><div class="modal-actions"><button class="primary" id="use-voice">Use transcript</button></div>');
+ $('#use-voice').onclick=()=>{const s=$('#transcript').value;closeModal();navigate('Conversations');$('#message').value=s;$('#message').focus()};
+ cleanup=()=>{try{window.AuraNative.stopVoice()}catch{}};
+ try{window.AuraNative.startVoice(prefs.language)}catch{$('#voice-status').textContent='Speech recognition could not start. You can type instead.'}
+ };
+}
+window.auraNativeTranscript=function(value){if(!$('#transcript'))return;$('#transcript').value=value;$('#voice-status').textContent=value?'Review your transcript before sharing.':'No speech was captured. You can type instead.'};
+window.auraBack=function(){if($('#modal').open){closeModal();return true}if(page!=='Dashboard'){navigate('Dashboard');return true}return false};
+let installPrompt=null;
+window.addEventListener('beforeinstallprompt',e=>{e.preventDefault();installPrompt=e});
+window.addEventListener('appinstalled',()=>{installPrompt=null});
+function installAura(){
+ if(installPrompt){installPrompt.prompt();installPrompt.userChoice.then(()=>{installPrompt=null});return}
+ showModal('Install Aura','<p class="muted">On Android, open this website in Chrome and use the browser menu’s Install app or Add to Home screen option. Installation requires an HTTPS address or localhost.</p>');
+}
+function openTool(id){
+ if(id==='breath'){
+ showModal('Breathing space','<p class="muted">Breathe gently at a pace that feels comfortable. Stop if you feel dizzy or uncomfortable.</p><div class="breath-stage"><div class="breath-ball" id="ball"></div></div><div class="center"><h3 id="breath-label">Ready when you are</h3><p class="muted" id="cycle"></p></div><div class="modal-actions"><button class="primary" id="breath-start">Start practice</button></div>');
+ let timer,step=0,running=false;const phases=[['Breathe in','inhale',4000],['Pause gently','hold',2000],['Breathe out','exhale',6000]];
+ function advance(){if(!running)return;const [label,cls,ms]=phases[step%3];$('#ball').className='breath-ball '+cls;$('#breath-label').textContent=label;$('#cycle').textContent='Cycle '+(Math.floor(step/3)+1);step++;timer=setTimeout(advance,ms)}
+ $('#breath-start').onclick=()=>{running=!running;if(running){$('#breath-start').textContent='Pause';advance()}else{clearTimeout(timer);$('#breath-start').textContent='Resume';$('#breath-label').textContent='Paused';$('#ball').className='breath-ball';step=Math.ceil(step/3)*3}};
+ cleanup=()=>{running=false;clearTimeout(timer)};
+ }else if(id==='ground'){
+ const prompts=['5 things you can see','4 things you can feel','3 things you can hear','2 things you can smell','1 thing you can taste'];
+ showModal('5–4–3–2–1 grounding','<p class="muted">Slowly notice each sense. Check each step when you’re ready.</p><div class="ground-list">'+prompts.map(p=>'<label><input type="checkbox"> '+p+'</label>').join('')+'</div><p class="muted" id="ground-status" style="margin-top:12px">Take your time.</p>');
+ $('#modal-content').querySelectorAll('input').forEach(()=>{});$('#modal-content').onchange=()=>{const n=$('#modal-content').querySelectorAll('input:checked').length;$('#ground-status').textContent=n===5?'Practice complete. Notice how you feel now.':n+' of 5 senses completed'};
+ }else if(id==='journal'){
+ showModal('Reflective journal','<p class="muted">What happened today? What do you need right now?</p><textarea id="journal-text" placeholder="Write freely…" aria-label="Journal entry" style="margin-top:12px"></textarea><div class="modal-actions"><button class="primary" id="save-journal">Save locally</button></div>');
+ $('#save-journal').onclick=()=>{const s=$('#journal-text').value.trim();if(!s){toast('Write an entry first');return}records.unshift({type:'journal',value:s,time:Date.now()});save();closeModal();toast('Journal entry saved')};
+ }
+}
+function drawOrb(){
+ const canvas=$('#orb');if(!canvas)return;
+ const ctx=canvas.getContext('2d');let w=0,h=0,frame=0,last=0;
+ const reduce=window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+ function size(){const r=canvas.getBoundingClientRect();w=r.width;h=r.height;const d=Math.min(devicePixelRatio||1,2);canvas.width=Math.round(w*d);canvas.height=Math.round(h*d);ctx.setTransform(d,0,0,d,0,0)}
+ const observer=new ResizeObserver(size);observer.observe(canvas);size();
+ const stars=Array.from({length:42},(_,i)=>({x:((i*73+17)%101)/101,y:((i*47+29)%103)/103,a:.15+(i%5)*.09}));
+ function paint(time){
+ if(!canvas.isConnected){observer.disconnect();return}
+ if(time-last<32&&!reduce){requestAnimationFrame(paint);return}last=time;
+ if(!w||!h){requestAnimationFrame(paint);return}
+ const t=reduce?0:time*.00013,cx=w*.50,cy=h*.49,r=Math.min(w*.37,h*.34);
+ ctx.clearRect(0,0,w,h);
+ let g=ctx.createRadialGradient(cx,cy,0,cx,cy,r*1.65);g.addColorStop(0,'rgba(95,91,242,.22)');g.addColorStop(.48,'rgba(85,80,225,.22)');g.addColorStop(.72,'rgba(82,78,210,.11)');g.addColorStop(1,'rgba(64,57,160,0)');ctx.fillStyle=g;ctx.fillRect(0,0,w,h);
+ for(const s of stars){ctx.fillStyle='rgba(185,184,255,'+s.a+')';ctx.beginPath();ctx.arc(s.x*w,s.y*h,s.a*1.7,0,Math.PI*2);ctx.fill()}
+ ctx.save();ctx.translate(cx,cy);
+ for(let k=0;k<3;k++){ctx.save();ctx.rotate(-.32+k*.19);ctx.strokeStyle='rgba(146,144,255,'+(.27-k*.055)+')';ctx.lineWidth=.8;ctx.beginPath();ctx.ellipse(0,0,r*(1.28+k*.10),r*(.34+k*.08),0,0,Math.PI*2);ctx.stroke();ctx.restore()}
+ g=ctx.createRadialGradient(-r*.32,-r*.36,r*.03,0,0,r);g.addColorStop(0,'#9b9cff');g.addColorStop(.24,'#5855c5');g.addColorStop(.63,'#292776');g.addColorStop(.88,'#151c56');g.addColorStop(1,'#414cba');ctx.fillStyle=g;ctx.beginPath();ctx.arc(0,0,r,0,Math.PI*2);ctx.fill();
+ function project(lat,lon){
+ let x=Math.cos(lat)*Math.cos(lon),y=Math.sin(lat),z=Math.cos(lat)*Math.sin(lon);
+ let a=.48;let yy=y*Math.cos(a)-z*Math.sin(a),zz=y*Math.sin(a)+z*Math.cos(a);y=yy;z=zz;
+ a=-.43;let xx=x*Math.cos(a)-y*Math.sin(a);yy=x*Math.sin(a)+y*Math.cos(a);
+ return [xx*r,yy*r,z]
+ }
+ ctx.save();ctx.beginPath();ctx.arc(0,0,r,0,Math.PI*2);ctx.clip();
+ // Fine curved latitude and longitude lines give the sphere depth.
+ for(let kind=0;kind<2;kind++){
+ const count=kind?44:27;
+ for(let i=1;i<count;i++){
+ let drawing=false;
+ ctx.beginPath();
+ for(let j=0;j<=100;j++){
+ let lat=kind?(-Math.PI/2+j/100*Math.PI):(-Math.PI/2+i/count*Math.PI);
+ let lon=kind?(i/count*Math.PI*2+t+.34*Math.sin(lat*2)):(j/100*Math.PI*2+t);
+ const p=project(lat,lon);
+ if(p[2]>-.06){if(drawing)ctx.lineTo(p[0],p[1]);else ctx.moveTo(p[0],p[1]);drawing=true}else drawing=false
+ }
+ ctx.strokeStyle=kind?'rgba(150,164,255,.46)':'rgba(136,130,255,.43)';
+ ctx.lineWidth=.65;ctx.stroke();
+ }
+ }
+ // Luminous flowing bands across the surface.
+ for(let k=0;k<4;k++){
+ ctx.beginPath();let started=false;
+ for(let j=0;j<=180;j++){
+ const lon=j/180*Math.PI*2+t;const lat=-.72+k*.43+.13*Math.sin(lon*3+k);
+ const p=project(lat,lon);
+ if(p[2]>0){if(!started){ctx.moveTo(p[0],p[1]);started=true}else ctx.lineTo(p[0],p[1])}else started=false
+ }
+ ctx.shadowColor=k%2?'#738bff':'#b192ff';ctx.shadowBlur=13;ctx.strokeStyle=k%2?'rgba(144,174,255,.82)':'rgba(185,159,255,.8)';ctx.lineWidth=1.4;ctx.stroke();ctx.shadowBlur=0
+ }
+ g=ctx.createRadialGradient(-r*.38,-r*.42,0,-r*.38,-r*.42,r*.72);g.addColorStop(0,'rgba(220,215,255,.46)');g.addColorStop(1,'rgba(160,154,255,0)');ctx.fillStyle=g;ctx.fillRect(-r,-r,r*2,r*2);ctx.restore();
+ ctx.shadowColor='#777aff';ctx.shadowBlur=16;ctx.strokeStyle='rgba(164,166,255,.83)';ctx.lineWidth=1.15;ctx.beginPath();ctx.arc(0,0,r,0,Math.PI*2);ctx.stroke();ctx.shadowBlur=0;
+ ctx.restore();if(!reduce)requestAnimationFrame(paint)
+ }
+ requestAnimationFrame(paint)
+}
+render();
+</script>
+<script>
+const nativePost=(name,value)=>window.AuraPlatform.post(name,value);
+let prefs=Object.assign({language:'en-US',spoken:true,theme:'auto',mood:'okay',online:false,endpoint:'',onlineSince:0},window.auraInitialPrefs||{});
+let healthSnapshot=null;
+const healthName=window.AuraPlatform.healthName;
+const languageNames={'en-US':'English','ml-IN':'മലയാളം'};
+const originalRender=render, originalRespond=respond;
+function savePrefs(){nativePost('auraPrefs',JSON.stringify(prefs))}
+function setTheme(){
+ const mood=prefs.theme==='auto'?prefs.mood:prefs.theme;
+ document.documentElement.dataset.moodTheme=({stressed:'dusk',anxious:'dusk',calm:'sage',low:'warm',okay:'base'})[mood]||mood;
+}
+function moodFromText(text){
+ const t=text.toLowerCase();
+ if(/suicid|kill myself|end my life|hurt myself|want to die|ആത്മഹത്യ|ജീവിക്കേണ്ട|സ്വയം പരിക്ക/.test(t))return 'crisis';
+ if(/anxious|anxiety|panic|worried|worry|fear|ഉത്കണ്ഠ|ആകുല|ഭയം|പേടി/.test(t))return 'anxious';
+ if(/stress|overwhelm|pressure|deadline|സമ്മർദ്ദ|ടെൻഷൻ|വല്ലാത്ത ഭാരം/.test(t))return 'stressed';
+ if(/sad|lonely|depress|grief|cry|ദുഃഖ|വിഷമ|സങ്കട|ഒറ്റപ്പെട/.test(t))return 'low';
+ if(/calm|relaxed|peaceful|ശാന്ത|സമാധാന|ആശ്വാസ/.test(t))return 'calm';
+ return null;
+}
+function guidedReply(text){
+ const mood=moodFromText(text);
+ if(prefs.language!=='ml-IN'){
+  if(mood==='crisis')return 'I’m sorry you’re hurting. If you might act on these thoughts or are in immediate danger, call your local emergency number now. Reach out to someone you trust or a local crisis line. Are you safe right now?';
+  return originalRespond(text);
+ }
+ const replies={
+ crisis:'നിങ്ങൾ ഇപ്പോൾ വലിയ വേദനയിലൂടെ പോകുന്നതായി തോന്നുന്നു. ഉടൻ അപകടമുണ്ടെങ്കിൽ നിങ്ങളുടെ പ്രദേശത്തെ അടിയന്തര സേവനങ്ങളെ വിളിക്കുക. വിശ്വസിക്കുന്ന ഒരാളെ ഇപ്പോൾ സമീപിക്കുക. നിങ്ങൾ ഇപ്പോൾ സുരക്ഷിതമായ സ്ഥലത്താണോ?',
+ anxious:'അത് ഭയപ്പെടുത്തുന്ന അനുഭവമായിരിക്കാം. സുഖകരമാണെങ്കിൽ കാലുകൾ നിലത്ത് വെച്ച് പതുക്കെ ശ്വസിക്കാം. ഇപ്പോൾ ഏറ്റവും കൂടുതൽ ആശങ്കപ്പെടുത്തുന്നത് എന്താണ്?',
+ stressed:'ഒരുപാട് കാര്യങ്ങൾ ഒരുമിച്ച് കൈകാര്യം ചെയ്യേണ്ടിവരുന്നതുപോലെ തോന്നുന്നു. നമുക്ക് പതുക്കെ തുടങ്ങാം. ഇപ്പോൾ ചെയ്യാൻ കഴിയുന്ന ഒരു ചെറിയ കാര്യം എന്താണ്?',
+ low:'ഇപ്പോൾ വിഷമം തോന്നുന്നത് കേൾക്കുന്നു. നിങ്ങൾക്ക് സംസാരിക്കാൻ ഞാൻ ഇവിടെ ഉണ്ട്. ഇന്ന് ഏറ്റവും ബുദ്ധിമുട്ടായി തോന്നിയ കാര്യം എന്താണ്?',
+ calm:'ഇപ്പോൾ കുറച്ച് ശാന്തത അനുഭവപ്പെടുന്നത് നല്ലതാണ്. ഈ സമാധാനം കിട്ടാൻ എന്താണ് സഹായിച്ചതെന്ന് തോന്നുന്നു?'
+ };
+ return replies[mood]||'ഇത് എന്നോട് പങ്കുവെച്ചതിന് നന്ദി. ഇപ്പോൾ നിങ്ങൾക്ക് എങ്ങനെ തോന്നുന്നു? കൂടുതൽ പറയാൻ ആഗ്രഹിക്കുന്നുവെങ്കിൽ ഞാൻ കേൾക്കാം.';
+}
+respond=guidedReply;
+function chooseLanguage(){
+ showModal('Conversation language','<p class="muted">Choose the language for voice input and replies.</p><div class="modal-actions"><button class="secondary" id="lang-en">English</button><button class="primary" id="lang-ml">മലയാളം</button></div>');
+ const choose=lang=>{prefs.language=lang;savePrefs();closeModal();render();toast('Language updated')};
+ $('#lang-en').onclick=()=>choose('en-US');$('#lang-ml').onclick=()=>choose('ml-IN');
+}
+window.auraVoiceUnavailable=function(){toast("A voice for this language is unavailable on this device.")};
+function speakReply(text){if(prefs.spoken)nativePost('auraSpeak',{text,language:prefs.language})}
+let aiSequence=0;
+const pendingAI=new Map();
+window.auraAIResult=function(result){
+ const pending=pendingAI.get(result.id);if(!pending)return;
+ clearTimeout(pending.timer);pendingAI.delete(result.id);
+ if(result.reply)pending.resolve(result.reply);else pending.reject(new Error(result.error||'Online reply unavailable'));
+};
+function askAI(body){
+ return new Promise((resolve,reject)=>{
+ const id=String(++aiSequence);
+ const timer=setTimeout(()=>{pendingAI.delete(id);reject(new Error('Timed out'))},48000);
+ pendingAI.set(id,{resolve,reject,timer});
+ nativePost('auraAI',{id,endpoint:prefs.endpoint,body});
+ });
+}
+share=async function(raw){
+ const text=raw.trim();if(!text){toast('Write a message first');return}
+ const button=$('#send');if(button)button.disabled=true;
+ const mood=moodFromText(text);
+ if(mood&&mood!=='crisis'){prefs.mood=mood;savePrefs();setTheme()}
+ let reply=guidedReply(text), onlineUsed=false;
+ if(prefs.online&&prefs.endpoint&&mood!=='crisis'){
+   const recent=records.filter(r=>r.type==='chat'&&r.time>=prefs.onlineSince).slice(0,3).reverse();
+   const messages=recent.flatMap(r=>[{role:'user',content:r.value},{role:'assistant',content:r.reply}]);
+   messages.push({role:'user',content:text});
+   if($('#reply'))$('#reply').innerHTML='<p class="muted">Aura is thinking…</p>';
+   try{reply=await askAI({language:prefs.language,messages});onlineUsed=true}
+   catch{toast('Online reply unavailable. Using a local reflection.')}
+ }
+ records.unshift({type:'chat',value:text,reply,time:Date.now()});save();
+ if(page==='Conversations'){
+   render();$('#reply').innerHTML='<div class="reply"><b>Aura</b><p>'+esc(reply)+'</p><small class="muted">'+(onlineUsed?'Online reply':'Local reflection')+'</small></div>';
+   speakReply(reply);$('#reply').scrollIntoView({behavior:'smooth',block:'nearest'});
+ }else if(button)button.disabled=false;
+};
+window.auraHealthResult=function(result){
+ healthSnapshot=result;
+ if(page==='Insights')render();
+ else toast(result.error||'Apple Health readings are ready in Insights');
+};
+function healthPanel(){
+ let details='<p class="muted">'+(healthName ? 'Read heart rate, heart rate variability and today’s steps from '+healthName+'. Your wearable must share data with that service.' : 'Import a simple CSV of wearable readings for this session. Browsers cannot read Apple Health or Health Connect directly.')+'</p>';
+ if(healthSnapshot){
+  if(healthSnapshot.error)details+='<p class="muted">'+esc(healthSnapshot.error)+'</p>';
+  else{
+   const lines=[['Heart rate','heart',' bpm'],['Heart rate variability','hrv',' ms'],['Steps today','steps','']];
+   details+=lines.map(([label,key,unit])=>{const v=healthSnapshot[key];return '<p style="margin-top:8px"><b>'+label+'</b> · '+(v?Math.round(v.value)+unit+(v.date?' <small class="muted"> · '+dateStr(v.date)+'</small>':''):'No data available')+'</p>'}).join('');
+   details+='<p class="muted" style="margin-top:10px">Readings can have different timestamps. They do not diagnose stress. How do you feel alongside these readings?</p><button class="secondary" id="health-checkin">Check in with yourself</button>';
+  }
+ }
+ return '<section class="panel compose section"><h2>'+(healthName||'Wearables')+'</h2>'+details+(healthName?'<button class="secondary" id="health-read">'+(healthSnapshot?'Refresh readings':'Connect '+healthName)+'</button>':'<label>Import wearable CSV <input id="health-import" type="file" accept=".csv,text/csv"></label><p class="muted">Use columns timestamp,heart_bpm,hrv_ms,steps_today. The last row is displayed locally for this session.</p>')+'</section>';
+}
+function onlineSetup(){
+ showModal('Enable online replies','<p class="muted">Your new messages and up to three recent exchanges after opting in will go to your service and OpenAI for a reply. This may incur API charges. Wearable readings are not added automatically.</p><label class="muted" for="endpoint">Your HTTPS service endpoint</label><input id="endpoint" type="url" placeholder="https://your-service.example/api/reply" value="'+esc(prefs.endpoint||window.AuraPlatform.defaultEndpoint||'')+'"><p class="muted" id="online-error"></p><div class="modal-actions"><button class="secondary" id="online-cancel">Cancel</button><button class="primary" id="online-enable">Enable online replies</button></div>');
+ $('#online-cancel').onclick=closeModal;
+ $('#online-enable').onclick=()=>{
+   let url;try{url=new URL($('#endpoint').value.trim());if(!(url.protocol==='https:' || (window.AuraPlatform.isWeb && url.origin===location.origin && ['localhost','127.0.0.1'].includes(location.hostname)))||url.username||url.password)throw Error()}catch{$('#online-error').textContent='Enter a valid HTTPS endpoint or the website’s local address.';return}
+   prefs.endpoint=url.href;prefs.online=true;prefs.onlineSince=Date.now();savePrefs();closeModal();render();toast('Online replies enabled');
+ };
+}
+render=function(){
+ originalRender();setTheme();
+ if(page==='Dashboard'){
+  const hero=$('.hero');
+  hero.insertAdjacentHTML('afterend','<div class="companion-bar"><button class="secondary" id="language-choice">Language · '+languageNames[prefs.language]+'</button><span class="muted">Theme · '+(prefs.theme==='auto'?'Adaptive':'Manual')+'</span></div>');
+  $('#language-choice').onclick=chooseLanguage;
+  document.querySelectorAll('[data-mood]').forEach(b=>{
+   const prior=b.onclick;b.onclick=e=>{prior(e);prefs.mood=({Calm:'calm',Okay:'okay',Anxious:'anxious',Stressed:'stressed'})[b.dataset.mood]||'okay';savePrefs();setTheme()};
+  });
+ }
+ if(page==='Settings'){
+  $('#content').insertAdjacentHTML('afterbegin','<section class="panel compose"><h2>Companion preferences</h2><label>Conversation language <select id="pref-language"><option value="en-US">English</option><option value="ml-IN">മലയാളം</option></select></label><label><input type="checkbox" id="pref-spoken"> Speak replies aloud</label><label>Theme <select id="pref-theme"><option value="auto">Adapt to mood</option><option value="base">Original lavender</option><option value="sage">Soft green</option><option value="dusk">Dusk purple</option><option value="warm">Warm peach</option></select></label><p class="muted">Adaptive themes use your check-ins and recognizable mood words in messages. You can choose a fixed theme anytime.</p><button class="secondary" id="online-toggle">'+(prefs.online?'Turn off online replies':'Set up online replies')+'</button><p class="muted">Online replies are '+(prefs.online?'on':'off')+'.</p></section>');
+  $('#pref-language').value=prefs.language;$('#pref-spoken').checked=prefs.spoken;$('#pref-theme').value=prefs.theme;
+  $('#pref-language').onchange=e=>{prefs.language=e.target.value;savePrefs()};
+  $('#pref-spoken').onchange=e=>{prefs.spoken=e.target.checked;savePrefs();if(!prefs.spoken)nativePost('auraSpeak',{text:'',language:prefs.language})};
+  $('#pref-theme').onchange=e=>{prefs.theme=e.target.value;savePrefs();setTheme()};
+  $('#online-toggle').onclick=()=>{if(prefs.online){prefs.online=false;prefs.onlineSince=0;savePrefs();render();toast('Online replies disabled')}else onlineSetup()};
+ }
+ if(page==='Insights'){
+  $('#content').insertAdjacentHTML('afterbegin',healthPanel());
+  if(!healthName){
+   $('#health-import').onchange=async e=>{
+    const file=e.target.files[0];if(!file)return;
+    if(file.size>1000000){toast('CSV is too large.');return}
+    try{
+     const rows=(await file.text()).trim().split(/\r?\n/).filter(Boolean);
+     const headers=rows.shift().split(',').map(x=>x.trim().toLowerCase());
+     const values=rows.at(-1).split(',').map(x=>x.trim());
+     const row=Object.fromEntries(headers.map((h,i)=>[h,values[i]]));
+     const time=Date.parse(row.timestamp);
+     if(!Number.isFinite(time))throw Error();
+     const snapshot={};
+     for(const [column,key] of [['heart_bpm','heart'],['hrv_ms','hrv'],['steps_today','steps']]){
+      const n=Number(row[column]);if(row[column]&&Number.isFinite(n)&&n>=0)snapshot[key]={value:n,...(key==='steps'?{}:{date:time})};
+     }
+     if(!Object.keys(snapshot).length)throw Error();
+     healthSnapshot=snapshot;render();toast('Wearable readings imported for this session');
+    }catch{toast('Check the CSV headers and timestamp.')}
+   };
+  }
+  if($('#health-checkin'))$('#health-checkin').onclick=()=>navigate('Dashboard');
+  if(healthName)$('#health-read').onclick=()=>{if($('#health-read'))$('#health-read').textContent='Requesting access…';nativePost('auraHealth','read')};
+ }
+ if(page==='Conversations'){
+  const message=$('#message');if(message&&prefs.language==='ml-IN')message.placeholder='ഇപ്പോൾ നിങ്ങൾക്ക് എങ്ങനെ തോന്നുന്നു?';
+ }
+};
+render();
+
+</script>
+<script>
+let pendingCheckin=null, checkinTimer=null;
+const previousHealthRender=render;
+const healthSource=typeof healthName!=='undefined'?healthName:'Apple Health';
+
+function attachReadings(entry, data) {
+  if(!prefs.linkHealth || !data || data.error)return;
+  const now=Date.now(), linked={};
+  for(const key of ['heart','hrv']){
+    const v=data[key];
+    if(v && Number.isFinite(v.value) && Number.isFinite(v.date) && Math.abs(now-v.date)<=15*60*1000)
+      linked[key]={value:v.value,date:v.date};
+  }
+  const steps=data.steps;
+  if(steps && Number.isFinite(steps.value))linked.steps={value:steps.value,date:now};
+  if(Object.keys(linked).length){entry.health=linked;save();toast('Wearable readings linked to check-in')}
+  else toast('No recent wearable readings were available to link.');
+}
+window.auraCheckinHealthResult=function(data){
+  clearTimeout(checkinTimer);
+  const entry=pendingCheckin;pendingCheckin=null;
+  if(!entry||!prefs.linkHealth||!records.includes(entry))return;
+  if(data?.error){toast('Wearable readings unavailable. Check Insights and permissions.');return}
+  attachReadings(entry,data);
+  if(page==='Insights')render();
+};
+function linkCheckin(entry){
+  if(!prefs.linkHealth)return;
+  if(!healthSource){attachReadings(entry,healthSnapshot);return}
+  if(pendingCheckin){toast('A wearable reading is already being checked.');return}
+  pendingCheckin=entry;
+  checkinTimer=setTimeout(()=>{pendingCheckin=null},20000);
+  nativePost('auraHealth','snapshot');
+}
+function healthConsent(){
+  showModal('Link wearable readings to check-ins','<p class="muted">When you choose a mood, Aura can save available heart rate and HRV readings from the previous 15 minutes, plus today’s steps, beside that check-in on this device. This does not diagnose stress. Readings are not sent automatically to the AI service.</p><p class="muted" style="margin-top:10px">'+(healthSource?'First connect '+esc(healthSource)+' in Insights and grant the data types you want to share.':'On the website, import a CSV in Insights first. The imported readings last for this session.')+'</p><div class="modal-actions"><button class="secondary" id="link-cancel">Cancel</button><button class="primary" id="link-enable">Enable linking</button></div>');
+  $('#link-cancel').onclick=closeModal;
+  $('#link-enable').onclick=()=>{prefs.linkHealth=true;savePrefs();closeModal();render();toast('Wearable linking enabled')};
+}
+function linkedHistory(){
+  const items=records.filter(r=>r.type==='mood'&&r.health).slice(0,12);
+  const body=items.length?items.map(r=>{
+    const h=r.health;
+    const parts=[h.heart?Math.round(h.heart.value)+' bpm':null,h.hrv?Math.round(h.hrv.value)+' ms HRV':null,h.steps?Math.round(h.steps.value)+' steps today':null].filter(Boolean);
+    return '<article class="entry"><b>'+esc(r.value)+'</b> · <small>'+dateStr(r.time)+'</small><p>'+esc(parts.join(' · '))+'</p></article>';
+  }).join(''):'<p class="muted">No linked check-ins yet. Enable linking, then record a mood on the dashboard.</p>';
+  return '<section class="panel compose section"><h2>Stress and wearable check-ins</h2><p class="muted">Your reported mood alongside readings available at check-in time. These are context, not a stress diagnosis.</p>'+body+'</section>';
+}
+render=function(){
+  previousHealthRender();
+  if(page==='Settings'){
+    $('#content').insertAdjacentHTML('afterbegin','<section class="panel compose"><h2>Wearable check-in linking</h2><p class="muted">Link available readings to your self-reported mood on this device.</p><button class="secondary" id="link-health">'+(prefs.linkHealth?'Turn off linking':'Enable linking')+'</button></section>');
+    $('#link-health').onclick=()=>{
+      if(prefs.linkHealth){prefs.linkHealth=false;pendingCheckin=null;clearTimeout(checkinTimer);savePrefs();render();toast('Wearable linking turned off')}
+      else healthConsent();
+    };
+  }
+  if(page==='Dashboard'){
+    document.querySelectorAll('[data-mood]').forEach(b=>{
+      const old=b.onclick;
+      b.onclick=e=>{const before=records[0];old(e);if(records[0]!==before&&records[0]?.type==='mood')linkCheckin(records[0])};
+    });
+  }
+  if(page==='Insights')$('#content').insertAdjacentHTML('beforeend',linkedHistory());
+};
+render();
+
+</script>
+</body></html>
