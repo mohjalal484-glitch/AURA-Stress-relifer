@@ -2,6 +2,10 @@
 
 The Aura wellness web app and its setup documentation.
 
+**Live prototype:** [Open AURA Stress relifer](https://mohjalal484-glitch.github.io/AURA-Stress-relifer/)
+
+The GitHub Pages prototype is public. It runs guided replies in the browser. Online AI replies require a separately hosted service and opt-in in Settings. Wearable readings can be imported as CSV; direct Apple Health and Health Connect access requires the native apps.
+
 ## Website and documentation
 
 - [Standalone HTML website](./index.html)
