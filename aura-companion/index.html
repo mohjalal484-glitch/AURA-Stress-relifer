@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#f6f5f2">
+<title>Aura — Your calm companion</title>
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" href="icons/aura-192.png">
+<link rel="apple-touch-icon" href="icons/aura-192.png">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<aside class="sidebar">
+  <div class="brand"><span class="brandmark" id="brandmark"></span><div><strong>Aura</strong><small>CALM COMPANION</small></div></div>
+  <div class="nav-label">WORKSPACE</div>
+  <nav id="nav" aria-label="Main navigation"></nav>
+  <div class="side-bottom"><div class="privacy"><span id="shield"></span><div><b>Private space</b><small>Saved on this device</small></div></div><button class="settings" id="settings"></button></div>
+</aside>
+<main>
+  <header class="top"><div><div class="eyebrow">PERSONAL SPACE</div><h1 id="page-title">Dashboard</h1></div><div class="date" id="date"></div></header>
+  <div id="content"></div>
+  <footer>Made for a little more calm <span>✦</span> Aura</footer>
+</main>
+<dialog id="modal"><div id="modal-content"></div></dialog>
+<div id="toast" role="status"></div>
+<script src="platform.js"></script>
+<script src="app.js"></script>
+<script src="companion.js"></script>
+<script src="health-link.js"></script>
+</body></html>

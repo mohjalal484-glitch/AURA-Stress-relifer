@@ -1,0 +1,9 @@
+{
+  "name": "Aura private workspace",
+  "image": "mcr.microsoft.com/devcontainers/javascript-node:1-22-bookworm",
+  "forwardPorts": [8787],
+  "portsAttributes": {
+    "8787": {"label": "Aura", "onAutoForward": "openBrowser"}
+  },
+  "postStartCommand": "nohup node aura-service/server.mjs > /tmp/aura.log 2>&1 &"
+}

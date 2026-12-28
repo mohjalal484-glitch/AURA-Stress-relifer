@@ -1,0 +1,15 @@
+{
+  "id": "./",
+  "name": "Aura Calm Companion",
+  "short_name": "Aura",
+  "description": "A calm space for guided reflection and daily check-ins.",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#f6f5f2",
+  "theme_color": "#292541",
+  "icons": [
+    {"src": "icons/aura-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any"},
+    {"src": "icons/aura-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any maskable"}
+  ]
+}
